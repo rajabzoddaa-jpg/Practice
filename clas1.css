@@ -1,0 +1,261 @@
+   body {
+       margin: 0;
+       font-family: sans-serif;
+       background-color: #f8f7fc;
+   }
+
+   .box1 {
+       width: 90%;
+       margin: auto;
+   }
+
+   .box2 {
+       background-color: white;
+       padding: 15px 0;
+   }
+
+   .box3 {
+       display: flex;
+       justify-content: space-between;
+       align-items: center;
+   }
+
+   .box3 h3 {
+       color: #55a98b;
+   }
+
+   .box4 {
+       display: flex;
+       gap: 35px;
+       padding: 15px 0;
+       border-bottom: 1px solid #dddddd;
+   }
+
+   .box4 p {
+       color: #777777;
+   }
+
+
+
+   .box5 {
+       display: flex;
+       justify-content: space-between;
+       align-items: center;
+       background-color: white;
+       padding: 35px 0;
+   }
+
+   .box6 {
+       width: 50%;
+   }
+
+   .box6 h1 {
+       font-size: 45px;
+       color: #333333;
+   }
+
+   .box6 p {
+       line-height: 1.6;
+       color: #555555;
+   }
+
+   .box7 {
+       width: 45%;
+   }
+
+   .box7 img {
+       width: 100%;
+   }
+
+   .box8 {
+       display: flex;
+       gap: 15px;
+       margin-top: 35px;
+   }
+
+   .box9 {
+       width: 50%;
+       background-color: #ffe4d9;
+       border-radius: 12px;
+       padding: 20px;
+       text-align: center;
+   }
+
+   .box10 {
+       width: 50%;
+       background-color: #d9f0e8;
+       border-radius: 12px;
+       padding: 20px;
+       text-align: center;
+   }
+
+   .box9 img,
+   .box10 img {
+       width: 70%;
+       height: 200px;
+       object-fit: contain;
+   }
+
+
+   .box11 {
+       background-color: #fff1c9;
+       border-radius: 12px;
+       margin-top: 15px;
+       padding: 25px;
+       text-align: center;
+   }
+
+   .box11 img {
+       margin-right: 130px;
+       align-items: end;
+   }
+
+
+   .box12 {
+       display: flex;
+       gap: 15px;
+       margin-top: 15px;
+       margin-bottom: 30px;
+   }
+
+   .box13 {
+       width: 50%;
+       background-color: #e6e5fa;
+       border-radius: 12px;
+       padding: 20px;
+       text-align: center;
+   }
+
+   .box14 {
+       width: 50%;
+       background-color: #ffe4d9;
+       border-radius: 12px;
+       padding: 20px;
+       text-align: center;
+   }
+
+   .box13 img,
+   .box14 img {
+       width: 70%;
+       height: 220px;
+       object-fit: contain;
+   }
+
+
+
+
+
+
+
+
+
+
+
+   .box15 {
+       width: 90%;
+       margin: 30px auto;
+   }
+
+
+
+   .box16 {
+       background-color: #d9f0e7;
+       height: 290px;
+       border-radius: 10px;
+       display: flex;
+       justify-content: center;
+       padding: 20px;
+       margin-bottom: 15px;
+   }
+
+   .box16 p {
+       width: 45%;
+       font-size: 14px;
+   }
+
+   .box17 {
+       display: flex;
+       gap: 15px;
+   }
+
+   .box18 {
+       background-color: #fff2bd;
+       width: 50%;
+       height: 270px;
+       border-radius: 10px;
+       text-align: center;
+       padding: 15px;
+   }
+
+   .box19 {
+       background-color: #e7e5fc;
+       width: 50%;
+       height: 270px;
+       border-radius: 10px;
+       text-align: center;
+       padding: 15px;
+   }
+
+   .box18 img,
+   .box19 img {
+       width: 180px;
+       height: 150px;
+       object-fit: contain;
+   }
+
+
+
+   .box20 {
+       background-color: #d9f0e7;
+       padding: 30px 7%;
+       display: flex;
+       justify-content: space-between;
+       align-items: center;
+       margin-top: 50px;
+   }
+
+   .box20 h2 {
+       font-size: 25px;
+   }
+
+   .box20 img {
+       width: 90px;
+       height: 90px;
+   }
+
+
+   .box21 {
+       display: flex;
+       justify-content: space-between;
+       padding: 35px 7%;
+       gap: 20px;
+   }
+
+   .box21 div {
+       width: 25%;
+   }
+
+   .box21 p {
+       font-size: 12px;
+       color: #555555;
+       line-height: 1.8;
+   }
+
+   .box21 h4 {
+       font-size: 13px;
+   }
+
+   .box22 {
+       border-top: 1px solid #eeeeee;
+       padding: 15px 7%;
+       display: flex;
+       justify-content: space-between;
+       font-size: 10px;
+       color: #999999;
+       
+   }
+
+   .box23 {
+       width: 200px;
+       height: 200px;
+   }
